@@ -18,6 +18,8 @@
 ![Bun](https://img.shields.io/badge/bun-%3E%3D1.1-black)
 ![Platform](https://img.shields.io/badge/platform-linux%20%7C%20macOS%20%7C%20Windows%20%28CI%20tested%29-lightgrey)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-mohamed-ashraf-elsaed-aletheia-mem-bbfe4348/badge.svg)](https://www.tensorblock.co/mcp/servers/github-mohamed-ashraf-elsaed-aletheia-mem-bbfe4348)
+
 इनमें सूचीबद्ध: [आधिकारिक MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=aletheia-mem), [Glama](https://glama.ai/mcp/servers/mohamed-ashraf-elsaed/aletheia-mem), [mcpservers.org](https://mcpservers.org/servers/mohamed-ashraf-elsaed/aletheia-mem), [TensorBlock awesome-mcp-servers](https://github.com/TensorBlock/awesome-mcp-servers/pull/4715) और [AlternativeTo](https://alternativeto.net/software/aletheia-mem/)।
 
 **स्थिति: अल्फ़ा।** मेमोरी इंजन और इंस्टॉलर टेस्ट में काम करते हैं। वास्तविक Claude Code, Command Code, Codex CLI और OpenCode ने जनरेट की गई MCP कॉन्फ़िग को सूचीबद्ध किया। लेखक की मशीन पर वास्तविक Claude Code (दो दिनों का उपयोग), Command Code (एक छोटा सत्र) और Codex CLI (एक इंटरैक्टिव सत्र) के सत्रों में हुक चले, सभी एक उपयोगकर्ता के साथ, सीक्रेट रिडैक्ट किए गए और चेकर को कोई लीक नहीं मिला। Cursor, Gemini CLI, Windsurf या OpenCode के अंदर अभी तक कोई हुक नहीं चला है, और उत्तर की सटीकता मापी नहीं गई है। CI टेस्ट सूट को Linux, macOS और Windows पर चलाता है। Windows पर दो हुक जाँच (Windsurf और Gemini CLI) छोड़ दी जाती हैं और वहाँ कोई वास्तविक टूल आज़माया नहीं गया, इसलिए Windows का परीक्षण केवल CI में हुआ है।

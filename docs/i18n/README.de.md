@@ -18,6 +18,8 @@
 ![Bun](https://img.shields.io/badge/bun-%3E%3D1.1-black)
 ![Platform](https://img.shields.io/badge/platform-linux%20%7C%20macOS%20%7C%20Windows%20%28CI%20tested%29-lightgrey)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-mohamed-ashraf-elsaed-aletheia-mem-bbfe4348/badge.svg)](https://www.tensorblock.co/mcp/servers/github-mohamed-ashraf-elsaed-aletheia-mem-bbfe4348)
+
 Gelistet in der [offiziellen MCP-Registry](https://registry.modelcontextprotocol.io/v0/servers?search=aletheia-mem), bei [Glama](https://glama.ai/mcp/servers/mohamed-ashraf-elsaed/aletheia-mem), [mcpservers.org](https://mcpservers.org/servers/mohamed-ashraf-elsaed/aletheia-mem), [TensorBlock awesome-mcp-servers](https://github.com/TensorBlock/awesome-mcp-servers/pull/4715) und [AlternativeTo](https://alternativeto.net/software/aletheia-mem/).
 
 **Status: Alpha.** Die Gedächtnis-Engine und die Installer funktionieren in Tests. Die echten Claude Code, Command Code, Codex CLI und OpenCode haben die erzeugte MCP-Konfiguration aufgelistet. Hooks liefen in realen Sitzungen von Claude Code (zwei Tage Nutzung), Command Code (eine kurze Sitzung) und Codex CLI (eine interaktive Sitzung), alle auf dem Rechner des Autors und einem Nutzer, mit redigierten Geheimnissen und ohne vom Prüfer gefundene Lecks. In Cursor, Gemini CLI, Windsurf oder OpenCode wurde noch kein Hook ausgeführt, und die Antwortgenauigkeit ist nicht gemessen. Die CI führt die Testsuite unter Linux, macOS und Windows aus. Unter Windows werden zwei Hook-Prüfungen (Windsurf und Gemini CLI) übersprungen und kein echtes Tool wurde dort ausprobiert; Windows ist daher nur in der CI getestet.

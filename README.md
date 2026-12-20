@@ -21,6 +21,8 @@
 
 <a href="https://alternativeto.net/software/aletheia-mem/about/?utm_source=badge&utm_medium=referral"><img src="https://alternativeto.net/static/badges/badge-compact-color.svg" alt="Aletheia Memory on AlternativeTo" height="44"></a>
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-mohamed-ashraf-elsaed-aletheia-mem-bbfe4348/badge.svg)](https://www.tensorblock.co/mcp/servers/github-mohamed-ashraf-elsaed-aletheia-mem-bbfe4348)
+
 Listed in the [official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=aletheia-mem), [Glama](https://glama.ai/mcp/servers/mohamed-ashraf-elsaed/aletheia-mem), [mcpservers.org](https://mcpservers.org/servers/mohamed-ashraf-elsaed/aletheia-mem), [TensorBlock awesome-mcp-servers](https://github.com/TensorBlock/awesome-mcp-servers/pull/4715) and [AlternativeTo](https://alternativeto.net/software/aletheia-mem/).
 
 </div>

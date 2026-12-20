@@ -18,6 +18,8 @@
 ![Bun](https://img.shields.io/badge/bun-%3E%3D1.1-black)
 ![Platform](https://img.shields.io/badge/platform-linux%20%7C%20macOS%20%7C%20Windows%20%28CI%20tested%29-lightgrey)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-mohamed-ashraf-elsaed-aletheia-mem-bbfe4348/badge.svg)](https://www.tensorblock.co/mcp/servers/github-mohamed-ashraf-elsaed-aletheia-mem-bbfe4348)
+
 掲載先: [公式 MCP レジストリ](https://registry.modelcontextprotocol.io/v0/servers?search=aletheia-mem)、[Glama](https://glama.ai/mcp/servers/mohamed-ashraf-elsaed/aletheia-mem)、[mcpservers.org](https://mcpservers.org/servers/mohamed-ashraf-elsaed/aletheia-mem)、[TensorBlock awesome-mcp-servers](https://github.com/TensorBlock/awesome-mcp-servers/pull/4715)、[AlternativeTo](https://alternativeto.net/software/aletheia-mem/)。
 
 **状態: アルファ。** メモリエンジンとインストーラーはテストで動作します。実際の Claude Code、Command Code、Codex CLI、OpenCode は生成された MCP 設定を一覧表示しました。フックは、作者のマシン上で Claude Code（2 日間の使用）、Command Code（1 回の短いセッション）、Codex CLI（1 回のインタラクティブなセッション）の実際のセッションで実行され、いずれも 1 ユーザーによるもので、シークレットは秘匿化され、チェッカーは漏えいを検出しませんでした。Cursor、Gemini CLI、Windsurf、OpenCode 内ではまだフックが実行されておらず、回答の正確さは測定していません。CI はテストスイートを Linux、macOS、Windows で実行します。Windows では 2 件のフック検査（Windsurf と Gemini CLI）をスキップしており、実際のツールは試していないため、Windows は CI でのみ検証されています。
