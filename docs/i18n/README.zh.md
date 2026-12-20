@@ -18,6 +18,8 @@
 ![Bun](https://img.shields.io/badge/bun-%3E%3D1.1-black)
 ![Platform](https://img.shields.io/badge/platform-linux%20%7C%20macOS%20%7C%20Windows%20%28CI%20tested%29-lightgrey)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-mohamed-ashraf-elsaed-aletheia-mem-bbfe4348/badge.svg)](https://www.tensorblock.co/mcp/servers/github-mohamed-ashraf-elsaed-aletheia-mem-bbfe4348)
+
 已收录于 [官方 MCP 注册表](https://registry.modelcontextprotocol.io/v0/servers?search=aletheia-mem)、[Glama](https://glama.ai/mcp/servers/mohamed-ashraf-elsaed/aletheia-mem)、[mcpservers.org](https://mcpservers.org/servers/mohamed-ashraf-elsaed/aletheia-mem)、[TensorBlock awesome-mcp-servers](https://github.com/TensorBlock/awesome-mcp-servers/pull/4715) 和 [AlternativeTo](https://alternativeto.net/software/aletheia-mem/)。
 
 **状态：alpha。** 记忆引擎和安装器已通过测试。真正的 Claude Code、Command Code、Codex CLI 和 OpenCode 已列出生成的 MCP 配置。钩子已在作者机器上的真实会话中运行，包括 Claude Code（使用两天）、Command Code（一次简短会话）和 Codex CLI（一次交互式会话），均由同一名用户在同一台机器上完成，密钥已脱敏，检查器未发现泄漏。Cursor、Gemini CLI、Windsurf 或 OpenCode 中还没有运行过钩子，答案准确率尚未测量。CI 在 Linux、macOS 和 Windows 上运行测试套件。在 Windows 上跳过了两项钩子检查（Windsurf 和 Gemini CLI），也没有试用任何真实工具，因此 Windows 仅在 CI 中测试过。

@@ -20,6 +20,8 @@
 ![Bun](https://img.shields.io/badge/bun-%3E%3D1.1-black)
 ![Platform](https://img.shields.io/badge/platform-linux%20%7C%20macOS%20%7C%20Windows%20%28CI%20tested%29-lightgrey)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-mohamed-ashraf-elsaed-aletheia-mem-bbfe4348/badge.svg)](https://www.tensorblock.co/mcp/servers/github-mohamed-ashraf-elsaed-aletheia-mem-bbfe4348)
+
 مُدرج في [سجل MCP الرسمي](https://registry.modelcontextprotocol.io/v0/servers?search=aletheia-mem)، و[Glama](https://glama.ai/mcp/servers/mohamed-ashraf-elsaed/aletheia-mem)، و[mcpservers.org](https://mcpservers.org/servers/mohamed-ashraf-elsaed/aletheia-mem)، و[TensorBlock awesome-mcp-servers](https://github.com/TensorBlock/awesome-mcp-servers/pull/4715)، و[AlternativeTo](https://alternativeto.net/software/aletheia-mem/).
 
 **الحالة: ألفا.** محرك الذاكرة والمثبّتات تعمل في الاختبارات. قامت أدوات Claude Code وCommand Code وCodex CLI وOpenCode الحقيقية بإدراج إعداد MCP المُولّد. شُغِّلت الخطّافات في جلسات حقيقية لكل من Claude Code (يومان من الاستخدام) وCommand Code (جلسة قصيرة واحدة) وCodex CLI (جلسة تفاعلية واحدة)، كل ذلك على جهاز المؤلف وبمستخدم واحد، مع حجب الأسرار وعدم عثور الفاحص على تسريبات. لم يُشغَّل أي خطّاف داخل Cursor أو Gemini CLI أو Windsurf أو OpenCode بعد، ودقة الإجابات غير مقيسة. تشغّل CI مجموعة الاختبارات على Linux وmacOS وWindows. على Windows يتم تخطي فحصين للخطّافات (Windsurf وGemini CLI) ولم تُجرَّب أي أداة حقيقية هناك، لذا فإن Windows مُختبَر في CI فقط.
